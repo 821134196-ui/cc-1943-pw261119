@@ -1,0 +1,10 @@
+name = "signature-layout"
+version = "0.1.0"
+defaultTargets = ["SignatureLayout"]
+
+[[lean_lib]]
+name = "SignatureLayout"
+
+[[lean_exe]]
+name = "signature-bench"
+root = "Bench"
